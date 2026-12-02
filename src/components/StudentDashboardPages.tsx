@@ -136,6 +136,7 @@ export function StudentCommunityPage() {
           heading="Say hello to the community team"
           subject="New Godaapp community message"
           description="Have an idea, want to collaborate, or need help finding your place in the community? Send us a message."
+          recipient="Partnership@godaapp.com"
         />
       </div>
     </main>
@@ -183,13 +184,17 @@ export function StudentSupportPage() {
                 <DashboardIcon aria-hidden="true" className="size-4" icon="lucide:mail" />
                 Support@godaapp.com
               </a>
-              <a className="inline-flex items-center gap-2 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline" href="mailto:info@godaapp.com">
+              <a className="inline-flex items-center gap-2 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline" href="mailto:Affiliate@godaapp.com">
                 <DashboardIcon aria-hidden="true" className="size-4" icon="lucide:mail" />
-                info@godaapp.com
+                Affiliate@godaapp.com
               </a>
-              <a className="inline-flex items-center gap-2 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline" href="mailto:Admin@godaapp.com">
+              <a className="inline-flex items-center gap-2 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline" href="mailto:Partnership@godaapp.com">
                 <DashboardIcon aria-hidden="true" className="size-4" icon="lucide:mail" />
-                Admin@godaapp.com
+                Partnership@godaapp.com
+              </a>
+              <a className="inline-flex items-center gap-2 text-muted-foreground underline-offset-4 hover:text-foreground hover:underline" href="mailto:Info@godaapp.com">
+                <DashboardIcon aria-hidden="true" className="size-4" icon="lucide:mail" />
+                Info@godaapp.com
               </a>
             </div>
           </div>
@@ -198,6 +203,7 @@ export function StudentSupportPage() {
           heading="Send a support request"
           subject="New Godaapp student support request"
           description="Tell us what happened and our team will get back to you."
+          recipient="Support@godaapp.com"
         />
       </div>
     </main>
