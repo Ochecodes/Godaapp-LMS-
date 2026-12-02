@@ -10,8 +10,9 @@ import { cn } from "@/lib/utils";
 
 const CONTACT_LINKS = [
   { icon: Mail, label: "Support@godaapp.com", href: "mailto:Support@godaapp.com" },
-  { icon: Mail, label: "info@godaapp.com", href: "mailto:info@godaapp.com" },
-  { icon: Mail, label: "Admin@godaapp.com", href: "mailto:Admin@godaapp.com" },
+  { icon: Mail, label: "Affiliate@godaapp.com", href: "mailto:Affiliate@godaapp.com" },
+  { icon: Mail, label: "Partnership@godaapp.com", href: "mailto:Partnership@godaapp.com" },
+  { icon: Mail, label: "Info@godaapp.com", href: "mailto:Info@godaapp.com" },
   { icon: Phone, label: "+234 814 535 6889", href: "tel:+2348145356889" },
   { icon: MessageCircle, label: "WhatsApp support", href: "https://wa.me/2348145356889?text=Hello%20Godaapp%20Support" },
   { icon: Headphones, label: "Contact support", href: "#contact-form" },
@@ -171,7 +172,7 @@ export function ContactWithGlobe({ className = "" }: { className?: string }) {
           <form
             ref={formRef}
             id="contact-form"
-            action="https://formsubmit.co/Admin@godaapp.com"
+            action="https://formsubmit.co/Support@godaapp.com"
             method="POST"
             onSubmit={handleSubmit}
             className="flex flex-col gap-5 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8"
