@@ -9,10 +9,12 @@ export function DashboardContactForm({
   heading,
   subject,
   description,
+  recipient,
 }: {
   heading: string;
   subject: string;
   description: string;
+  recipient: string;
 }) {
   const formRef = useRef<HTMLFormElement>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -34,7 +36,7 @@ export function DashboardContactForm({
 
   return (
     <form
-      action="https://formsubmit.co/Admin@godaapp.com"
+      action={`https://formsubmit.co/${recipient}`}
       className="space-y-4 rounded-2xl border border-border bg-card p-5 sm:p-7"
       method="POST"
       onSubmit={submit}

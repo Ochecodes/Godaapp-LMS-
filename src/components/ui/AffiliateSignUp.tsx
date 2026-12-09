@@ -121,8 +121,8 @@ export default function AffiliateSignUp() {
                 </p>
                 <p className="mt-2">
                   Questions? Email{" "}
-                  <a className="font-semibold underline underline-offset-2" href="mailto:Support@godaapp.com">
-                    Support@godaapp.com
+                  <a className="font-semibold underline underline-offset-2" href="mailto:Affiliate@godaapp.com">
+                    Affiliate@godaapp.com
                   </a>
                   .
                 </p>
@@ -131,7 +131,7 @@ export default function AffiliateSignUp() {
 
             <form
               ref={formRef}
-              action="https://formsubmit.co/Admin@godaapp.com"
+              action="https://formsubmit.co/Affiliate@godaapp.com"
               method="POST"
               target="affiliate-application-notification"
               onSubmit={handleSubmit}
